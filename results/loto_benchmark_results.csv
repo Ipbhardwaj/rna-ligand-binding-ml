@@ -1,0 +1,5 @@
+Feature_Set,Model,LOTO_ROC_AUC,ROC_AUC_95_CI,LOTO_PR_AUC,LOTO_MCC,MCC_95_CI,Bal_Accuracy
+Combined Descriptors and ECFP4,Uniform Dummy,0.5,"[0.500, 0.500]",0.5,-0.2304,"[-0.360, -0.095]",0.3846
+Combined Descriptors and ECFP4,Random Forest,0.8114,"[0.750, 0.867]",0.7898,0.4963,"[0.383, 0.613]",0.7474
+Combined Descriptors and ECFP4,Logistic Regression,0.8292,"[0.767, 0.885]",0.8189,0.5786,"[0.463, 0.683]",0.7899
+Combined Descriptors and ECFP4,XGBoost,0.8288,"[0.770, 0.882]",0.8246,0.4718,"[0.353, 0.588]",0.7344

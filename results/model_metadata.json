@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-07-22T11:50:03.528551",
+  "environment": {
+    "scikit_learn_version": "1.9.0",
+    "xgboost_version": "3.3.0",
+    "rdkit_version": "2026.03.4"
+  },
+  "cv_strategy": {
+    "type": "GroupKFold",
+    "folds": 5,
+    "grouping_column": "canonical_smiles / Molecule_ChEMBL_ID"
+  },
+  "outputs": {
+    "summary_results": "results\\benchmark_summary_results.csv",
+    "oof_predictions": "results\\oof_predictions\\master_oof_predictions.csv"
+  }
+}
