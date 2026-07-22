@@ -124,7 +124,7 @@ TreeSHAP analysis on the combined feature matrix revealed that continuous 2D phy
 ---
 
 ## 4. Limitations and Future Directions
-1. **Dataset Scale and Diversity:** The benchmark comprises 217 unique compounds across six RNA target classes. Expanding this dataset as public RNA bioactivity data grows will be necessary to refine transferability estimates.
+1. Dataset Scale and Target Distribution: The benchmark comprises 217 unique compounds across six RNA target classes, of which four contain dual-class active/inactive distributions suitable for per-target LOTO performance metrics. Crucially, sample sizes across individual target classes vary substantially (ranging from $N=88$ down to $N=5$ for CHEMBL612514), leading to wide per-target bootstrap confidence intervals (e.g., LOTO MCC 95% CI: [-0.200, 0.700] for target CHEMBL612514). While this dataset represents the available ChEMBL-curated bioactivity records meeting our hydration criteria, expanding this target set as public RNA screening data grows will be essential to narrow confidence intervals and further refine target-level transferability bounds.
 2. **Absence of RNA Structural Features:** This benchmark evaluates ligand-based representations. Integrating 3D RNA pocket topology, electrostatic surface maps, or sequence embeddings could improve cross-target prediction.
 3. **Retrospective Evaluation:** Performance was evaluated using retrospective cross-validation; prospective experimental validation against uncharacterized RNA constructs represents an important next step.
 
