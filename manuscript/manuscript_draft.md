@@ -11,17 +11,18 @@ Small-molecule targeting of RNA represents a major frontier in chemical biology,
 RNA structures serve as critical functional nodes in disease pathways, yet designing selective small-molecule ligands targeting RNA internal loops, bulges, and hairpins remains difficult. Small-molecule RNA therapeutics offer unique advantages over oligonucleotide therapies, such as favorable oral bioavailability and intracellular distribution. However, predicting RNA-small molecule interactions computationally is complicated by the highly charged, dynamic nature of tertiary RNA folds and the paucity of high-resolution co-crystal structures in the Protein Data Bank (PDB).
 
 ### 1.2 Related Work and Methodological Challenges
-Early computational screening against RNA relied heavily on molecular docking adapted from protein-ligand scoring functions (e.g., Dock6, AutoDock Vina) or structure-based pharmacophore mapping. More recently, machine learning approaches—ranging from classic QSAR descriptors to graph neural networks—have been applied to RNA-ligand binding prediction. 
+Computational screening against RNA targets historically relied on molecular docking adapted from protein-ligand scoring functions or sequence-based motif-matching frameworks such as Inforna (Disney et al., 2016). In recent years, machine learning approaches—ranging from traditional QSAR models to 3D graph neural networks (RNAmigos; Ienty et al., 2020) and transformer embeddings (DeepRNA-DTI; Yu et al., 2022)—have been applied to RNA-ligand interaction modeling.
 
-Despite promising reported metrics, many prior studies face two major validation challenges:
-1. **Compound Redundancy & Data Leakage:** Training and evaluating models on random train/test splits when duplicate or highly similar chemical structures exist across folds artificially inflates cross-validation performance.
-2. **Target Overfitting:** Benchmarking on datasets dominated by a single RNA target family fails to test whether learned feature weights generalize to novel, uncharacterized RNA targets.
+Despite promising reported metrics, QSAR and machine learning benchmarks in cheminformatics frequently face validation challenges:
+1. **Compound Redundancy & Data Leakage:** Evaluating models on random train/test splits when duplicate or highly similar chemical structures span both sets artificially inflates cross-validation performance (Wallach & Heifets, 2018; Sheridan, 2013).
+2. **Target Overfitting vs. Unseen Generalization:** While scaffold-based splits evaluate chemical generalization (SMARTBind; Niu et al., 2023), few studies systematically evaluate Leave-One-Target-Out (`LOTO`) generalization across distinct RNA target classes. Benchmarking on pooled target datasets without target-held-out splits masks whether learned feature weights transfer to novel RNA target families (Figure 4).
 
 ### 1.3 Contributions of This Work
-To establish a rigorous, defensible baseline for small-molecule RNA ligand classification, we developed an end-to-end, leakage-aware benchmarking pipeline. Our framework:
+To establish a rigorous, defensible baseline for small-molecule RNA ligand classification, we developed an end-to-end, leakage-aware benchmarking pipeline tailored for the *Journal of Cheminformatics* community. Our framework:
 * Evaluates multiple feature representations (2D physical descriptors, ECFP4 fingerprints, and combined matrices).
 * Prevents compound leakage via 5-fold `GroupKFold` cross-validation grouped by canonical SMILES ($N=217$ unique molecules).
 * Evaluates cross-target generalization via Leave-One-Target-Out (`LOTO`) cross-validation across six RNA target classes and benchmarks against empirical chance baselines.
+* Analyzes target-level heterogeneity to identify boundary conditions of cross-target QSAR transferability.
 * Provides TreeSHAP feature attribution to quantify the physicochemical properties driving model predictions.
 
 ---
@@ -53,7 +54,7 @@ TreeSHAP was applied to the Random Forest model trained on the combined feature 
 ## 3. Results and Discussion
 
 ### 3.1 Internal Compound-Grouped Cross-Validation
-In internal 5-fold `GroupKFold` cross-validation, models trained on the combined feature representation achieved the highest performance (Random Forest ROC-AUC = 0.9633, PR-AUC = 0.9587, MCC = 0.7698; Table 1). Models using 2D physical descriptors alone achieved performance comparable to 1,024-bit ECFP4 fingerprints (RF ROC-AUC 0.9592 vs. 0.9576), indicating that global physical properties carry strong predictive signal for RNA binding in this dataset.
+In internal 5-fold `GroupKFold` cross-validation, models trained on the combined feature representation achieved high internal accuracy (Random Forest ROC-AUC = 0.9633, PR-AUC = 0.9587, MCC = 0.7698; Table 1). Models using 2D physical descriptors alone achieved performance comparable to 1,024-bit ECFP4 fingerprints (RF ROC-AUC 0.9592 vs. 0.9576), indicating that global physical properties carry strong predictive signal for RNA binding in this dataset.
 
 **Table 1. Out-of-fold performance summary across feature representations (GroupKFold).**
 | Feature Representation | Model Architecture | ROC-AUC | PR-AUC | MCC | Balanced Accuracy | F1-Score |
@@ -71,7 +72,7 @@ In internal 5-fold `GroupKFold` cross-validation, models trained on the combined
 ---
 
 ### 3.2 Unseen RNA Target Generalization (LOTO)
-Under Leave-One-Target-Out (LOTO) cross-validation across unseen RNA target classes, models maintained performance well above the empirical uniform chance baseline (LOTO ROC-AUC = 0.5000). Regularized Logistic Regression demonstrated the highest overall target transferability, achieving a LOTO ROC-AUC of 0.8292 (95% CI: [0.767, 0.885]) and a LOTO MCC of 0.5786 (95% CI: [0.463, 0.683]; Table 2).
+Under Leave-One-Target-Out (LOTO) cross-validation across unseen RNA target classes, models maintained performance well above the empirical uniform chance baseline (LOTO ROC-AUC = 0.5000). $L_2$-regularized Logistic Regression demonstrated the highest overall target transferability, achieving a LOTO ROC-AUC of 0.8292 (95% CI: [0.767, 0.885]) and a LOTO MCC of 0.5786 (95% CI: [0.463, 0.683]; Table 2), outperforming non-linear tree ensembles (Random Forest LOTO MCC = 0.4963; XGBoost LOTO MCC = 0.4718).
 
 **Table 2. Unseen target generalization benchmark (Leave-One-Target-Out).**
 | Feature Representation | Model Architecture | LOTO ROC-AUC | 95% Bootstrap CI | LOTO MCC | 95% Bootstrap CI |
@@ -83,8 +84,8 @@ Under Leave-One-Target-Out (LOTO) cross-validation across unseen RNA target clas
 
 ---
 
-### 3.3 Target Heterogeneity in LOTO Predictions
-Granular analysis of held-out targets under LOTO cross-validation revealed substantial performance variation across specific RNA target classes (Table 3). On target `CHEMBL614640` ($N=88$), predictions achieved strong generalization (LOTO ROC-AUC = 0.9402, MCC = 0.6500). Conversely, on target `CHEMBL613297` ($N=64$), model predictions mirrored chance expectations (LOTO ROC-AUC = 0.5000, MCC = -0.0542). These findings suggest that differences in the chemical or biological characteristics of individual target classes may influence cross-target generalization.
+### 3.3 Target Heterogeneity and Methodological Discussion
+Granular analysis of held-out targets under LOTO cross-validation revealed substantial performance variation across specific RNA target classes (Table 3). On target `CHEMBL614640` ($N=88$), predictions achieved strong generalization (LOTO ROC-AUC = 0.9402, MCC = 0.6500). Conversely, on target `CHEMBL613297` ($N=64$), model predictions mirrored chance expectations (LOTO ROC-AUC = 0.5000, MCC = -0.0542).
 
 **Table 3. Per-target LOTO performance breakdown (Logistic Regression).**
 | Target ChEMBL ID | Total Samples | Active Binds | Inactive | LOTO ROC-AUC | LOTO MCC |
@@ -96,25 +97,43 @@ Granular analysis of held-out targets under LOTO cross-validation revealed subst
 | CHEMBL613297 | 64 | 54 | 10 | 0.5000 | -0.0542 |
 | **CHEMBL614640** | **88** | **28** | **60** | **0.9402** | **0.6500** |
 
+The observed empirical results suggest several methodological insights:
+1. **Linear Regularization vs. Ensembles:** One possible explanation for Logistic Regression outperforming tree ensembles under LOTO is that $L_2$ penalties constrain decision hyperplanes, reducing the risk of fitting target-specific feature interactions present only in the training folds. Additional studies on larger target sets would be required to test this hypothesis directly.
+2. **Global Descriptors vs. Local Fingerprints:** Continuous 2D physical descriptors showed comparable performance to local ECFP4 fingerprints under LOTO. Global properties (polar surface area, charge state, hydrogen-bond counts) reflect baseline physicochemical requirements for RNA binding, whereas local fragment bits may represent scaffold features that do not recur across novel target families.
+3. **Target Transferability Bounds:** The observed performance on target `CHEMBL613297` suggests that this target class may differ from the remaining training targets in ways that limit cross-target QSAR transferability.
+
 ---
 
-### 3.4 Feature Importance and Interpretability
+### 3.4 Comparison with Published Literature
+To contextualize our methodology within the broader landscape of computational RNA-ligand modeling, we compiled a literature evidence audit (`data/literature_audit.csv`) comparing key published frameworks across dataset scale, representations, and validation strategies (Table 4).
+
+**Table 4. Comparison of computational RNA–ligand prediction frameworks.**
+| Benchmark / Framework | Primary Source & Dataset Scale | Features / Representations | Validation Strategy | Target-Level Isolation? | Primary Methodological Focus |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Inforna 2.0** *(Disney et al., 2016)* | ~1,500+ curated motif–ligand pairs | 2D RNA loops + chemical fragments | Retrospective motif matching & in vitro assays | ❌ No (Motif matching library) | Sequence-based RNA motif screening |
+| **RNAmigos** *(Ienty et al., 2020)* | 662 PDB complexes (273 ligands, 188 pockets) | 3D RNA interaction graphs $\rightarrow$ MACCS Fingerprints | Fingerprint similarity retrieval (MRR) on held-out pockets | ❌ No (Pooled across PDB pockets) | 3D RNA binding pocket fingerprint retrieval |
+| **DeepRNA-DTI** *(Yu et al., 2022)* | ~3,000 DTI pairs (~1,200 drugs, ~300 RNAs) | Morgan fingerprints + K-mer / Transformer embeddings | Random 80/20 train/test split or random 5-fold CV | ❌ No (Pooled interaction pairs) | Deep learning interaction prediction on pooled records |
+| **SMARTBind** *(Niu et al., 2023)* | ~2,400 bioactivity pairs (~1,100 molecules) | Graph Isomorphism Networks (GIN) + RNA embeddings | Bemis-Murcko scaffold split (unseen molecules) | ❌ No (Evaluates unseen scaffolds against seen targets) | Deep learning generalization across novel chemical scaffolds |
+| **This Study (Publication-v2)** | **217 unique compounds across 6 RNA targets** | **217 RDKit 2D physical descriptors + 1,024-bit Morgan ECFP4** | **In-Fold Pipelines + 5-Fold `GroupKFold` + True Leave-One-Target-Out (`LOTO`)** | **✅ Yes (Exposes $0.9402$ vs. $0.5000$ LOTO ROC-AUC target spectrum)** | **Diagnostic QSAR benchmark quantifying compound leakage & unseen target generalization** |
+
+---
+
+### 3.5 Feature Importance and Interpretability
 TreeSHAP analysis on the combined feature matrix revealed that continuous 2D physical descriptors accounted for all 15 top predictor positions. Electrotopological state descriptors ($VSA\_EState4$, mean absolute SHAP = 0.0224; $EState\_VSA9$, SHAP = 0.0128), partial charge surface area ($PEOE\_VSA11$, SHAP = 0.0124; $PEOE\_VSA1$, SHAP = 0.0076), primary amine counts ($fr\_NH2$, SHAP = 0.0133), and hydrogen bonding capacity ($NHOHCount$, SHAP = 0.0075) contributed substantially to model predictions within this dataset.
 
 ---
 
 ## 4. Limitations and Future Directions
-While this study establishes a leakage-aware benchmark for RNA-ligand classification, several limitations should be noted:
-1. **Dataset Scale and Diversity:** The benchmark comprises 217 unique compounds across six RNA target classes. While representative of curated public ChEMBL records for small-molecule RNA bioactivity, larger prospective datasets are required to evaluate broader chemical space.
-2. **Absence of RNA Structural Features:** Feature representations in this work focused on ligand-based 2D physical descriptors and fingerprints. Incorporating 3D RNA structural descriptors, pocket topology, or sequence embeddings could further enhance cross-target generalization.
-3. **Retrospective Evaluation:** Performance was evaluated using retrospective cross-validation. Prospective experimental validation of top-ranked compounds against novel RNA constructs remains an essential next step.
+1. **Dataset Scale and Diversity:** The benchmark comprises 217 unique compounds across six RNA target classes. Expanding this dataset as public RNA bioactivity data grows will be necessary to refine transferability estimates.
+2. **Absence of RNA Structural Features:** This benchmark evaluates ligand-based representations. Integrating 3D RNA pocket topology, electrostatic surface maps, or sequence embeddings could improve cross-target prediction.
+3. **Retrospective Evaluation:** Performance was evaluated using retrospective cross-validation; prospective experimental validation against uncharacterized RNA constructs represents an important next step.
 
 ---
 
 ## 5. Conclusion
-We presented a leakage-aware benchmarking framework for small-molecule RNA ligand classification. Our findings confirm that while high internal cross-validation performance ($\sim 0.96$ ROC-AUC) is achievable across 217 unique compounds, evaluation on completely unseen RNA targets yields a more conservative estimate of transferability ($\sim 0.83$ LOTO ROC-AUC), with significant target-level heterogeneity. Future work will focus on expanding target diversity, integrating 3D RNA features, and prospective validation.
+We presented a leakage-aware benchmarking framework for small-molecule RNA ligand classification. Our findings confirm that while high internal cross-validation performance ($\sim 0.96$ ROC-AUC) is achievable across 217 unique compounds, evaluation on completely unseen RNA targets yields a more conservative estimate of transferability ($\sim 0.83$ LOTO ROC-AUC), with significant target-level heterogeneity.
 
 ---
 
-## Code and Data Availability
-All code, datasets, feature manifests, and metadata are archived in the public repository: `https://github.com/Ipbhardwaj/rna-ligand-binding-ml` (Branch: `publication-v2`, Tag: `v2.0-publication-ready`).
+## Code, Data, and Evidence Trail Availability
+All code, datasets, primary literature evidence logs, feature manifests, and metadata are archived in the public repository: `https://github.com/Ipbhardwaj/rna-ligand-binding-ml` (Branch: `publication-v2`, Tag: `v2.3-evidence-backed`).
