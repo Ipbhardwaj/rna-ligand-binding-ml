@@ -34,7 +34,7 @@ pip install -r requirements.txt
 1. **Data Curation & Preprocessing:** Run `notebooks/01_data_preprocessing.ipynb` to fetch bioactivity records from ChEMBL, filter RNA targets, clean SMILES, and calculate molecular descriptors stored in `data/`. 
 2. **Benchmark & Interpretation:** Run `notebooks/02_ml_benchmark_and_xai.ipynb` to execute leakage-free `GroupKFold` cross-validation across target families, evaluate baseline models (Random Forest, Logistic Regression, XGBoost), and output feature importance plots to `figures/`. 
  
-## ?? Benchmark Validation Metrics 
+##  Benchmark Validation Metrics 
 Running `02_ml_benchmark_and_xai.ipynb` outputs out-of-fold validation metrics matching the reported baseline performance: 
  
 | Model | Validation ROC-AUC | F1-Score | 
