@@ -2,24 +2,24 @@
  
 A transparent, leakage-aware computational benchmark for small-molecule RNA drug discovery using curated ChEMBL bioactivity data. 
  
-## ?? Project Structure 
+##  Project Structure 
 ```text 
 rna-ligand-binding-ml/ 
-ÃÄÄ data/               # Curated ChEMBL bioactivity and benchmark CSVs 
-ÃÄÄ figures/            # Performance plots and feature importance figures 
-ÃÄÄ manuscript/         # Full scientific report documentation 
-ÃÄÄ notebooks/          # Step-by-step pipeline execution notebooks 
-³   ÃÄÄ 01_data_preprocessing.ipynb 
-³   ÀÄÄ 02_ml_benchmark_and_xai.ipynb 
-ÃÄÄ .gitattributes      # Override language stats to Python 
-ÃÄÄ .gitignore          # File exclusions 
-ÃÄÄ CITATION.cff        # Citation metadata 
-ÃÄÄ LICENSE             # Open-source MIT License 
-ÃÄÄ README.md           # Quickstart and reproduction guide 
-ÀÄÄ requirements.txt    # Frozen Python dependency environment 
+ÃƒÃ„Ã„ data/               # Curated ChEMBL bioactivity and benchmark CSVs 
+ÃƒÃ„Ã„ figures/            # Performance plots and feature importance figures 
+ÃƒÃ„Ã„ manuscript/         # Full scientific report documentation 
+ÃƒÃ„Ã„ notebooks/          # Step-by-step pipeline execution notebooks 
+Â³   ÃƒÃ„Ã„ 01_data_preprocessing.ipynb 
+Â³   Ã€Ã„Ã„ 02_ml_benchmark_and_xai.ipynb 
+ÃƒÃ„Ã„ .gitattributes      # Override language stats to Python 
+ÃƒÃ„Ã„ .gitignore          # File exclusions 
+ÃƒÃ„Ã„ CITATION.cff        # Citation metadata 
+ÃƒÃ„Ã„ LICENSE             # Open-source MIT License 
+ÃƒÃ„Ã„ README.md           # Quickstart and reproduction guide 
+Ã€Ã„Ã„ requirements.txt    # Frozen Python dependency environment 
 ``` 
  
-## ?? Quickstart & Reproducibility 
+##  Quickstart & Reproducibility 
  
 ### 1. Environment Setup 
 ```bash 
