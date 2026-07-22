@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-07-22T11:35:56.970025",
+  "rdkit_version": "2026.03.4",
+  "dataset_qc": {
+    "initial_records": 218,
+    "valid_molecules": 218,
+    "invalid_smiles": 0,
+    "duplicate_structures": 1,
+    "duplicates_removed": false
+  },
+  "fingerprint": {
+    "type": "Morgan / ECFP4",
+    "radius": 2,
+    "bits": 1024,
+    "representation": "Binary Bit Vector"
+  },
+  "descriptors": {
+    "total_computed": 217,
+    "all_nan_count": 0,
+    "zero_variance_count": 36,
+    "exceptions_logged": {},
+    "missing_cells_retained_for_cv": 0
+  },
+  "exported_files": {
+    "descriptors_only": "data/features_descriptors_only.csv",
+    "ecfp4_only": "data/features_ecfp4_only.csv",
+    "combined": "data/features_combined_2d_ecfp4.csv",
+    "manifest": "data/feature_manifest.csv"
+  }
+}

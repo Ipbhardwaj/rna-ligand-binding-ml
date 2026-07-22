@@ -1,0 +1,1242 @@
+FeatureName,FeatureType,Description,IsAllNaN,IsZeroVariance
+MaxAbsEStateIndex,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MaxEStateIndex,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MinAbsEStateIndex,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MinEStateIndex,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+qed,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SPS,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MolWt,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+HeavyAtomMolWt,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+ExactMolWt,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumValenceElectrons,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumRadicalElectrons,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+MaxPartialCharge,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MinPartialCharge,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MaxAbsPartialCharge,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MinAbsPartialCharge,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+FpDensityMorgan1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+FpDensityMorgan2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+FpDensityMorgan3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_MWHI,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_MWLOW,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_CHGHI,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_CHGLO,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_LOGPHI,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_LOGPLOW,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_MRHI,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BCUT2D_MRLOW,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+AvgIpc,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BalabanJ,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+BertzCT,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi0,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi0n,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi0v,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi1n,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi1v,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi2n,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi2v,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi3n,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi3v,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi4n,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Chi4v,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+HallKierAlpha,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Ipc,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Kappa1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Kappa2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Kappa3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+LabuteASA,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA10,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA11,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA12,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA13,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA14,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA4,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA5,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA6,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA7,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA8,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+PEOE_VSA9,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA10,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA4,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA5,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA6,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA7,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SMR_VSA8,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+SMR_VSA9,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA10,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA11,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA12,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA4,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA5,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA6,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA7,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA8,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+SlogP_VSA9,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+TPSA,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA10,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA11,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA4,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA5,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA6,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA7,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA8,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+EState_VSA9,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState10,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState4,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState5,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState6,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState7,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState8,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+VSA_EState9,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+FractionCSP3,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+HeavyAtomCount,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NHOHCount,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NOCount,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAliphaticCarbocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAliphaticHeterocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAliphaticRings,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAmideBonds,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAromaticCarbocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAromaticHeterocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAromaticRings,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumAtomStereoCenters,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumBridgeheadAtoms,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+NumHAcceptors,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumHDonors,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumHeteroatoms,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumHeterocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumRotatableBonds,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumSaturatedCarbocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumSaturatedHeterocycles,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumSaturatedRings,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+NumSpiroAtoms,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+NumUnspecifiedAtomStereoCenters,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+Phi,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+RingCount,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MolLogP,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+MolMR,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Al_COO,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Al_OH,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Al_OH_noTert,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_ArN,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Ar_COO,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_Ar_N,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Ar_NH,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Ar_OH,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_COO,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_COO2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_C_O,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_C_O_noCOO,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_C_S,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_HOCCN,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_Imine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_NH0,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_NH1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_NH2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_N_O,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_Ndealkylation1,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Ndealkylation2,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_Nhpyrrole,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_SH,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_aldehyde,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_alkyl_carbamate,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_alkyl_halide,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_allylic_oxid,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_amide,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_amidine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_aniline,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_aryl_methyl,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_azide,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_azo,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_barbitur,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_benzene,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_benzodiazepine,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_bicyclic,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_diazo,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_dihydropyridine,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_epoxide,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_ester,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_ether,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_furan,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_guanido,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_halogen,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_hdrzine,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_hdrzone,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_imidazole,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_imide,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_isocyan,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_isothiocyan,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_ketone,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_ketone_Topliss,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_lactam,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_lactone,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_methoxy,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_morpholine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_nitrile,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_nitro,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_nitro_arom,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_nitro_arom_nonortho,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_nitroso,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_oxazole,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_oxime,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_para_hydroxylation,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_phenol,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_phenol_noOrthoHbond,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_phos_acid,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_phos_ester,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_piperdine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_piperzine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_priamide,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_prisulfonamd,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_pyridine,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_quatN,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_sulfide,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_sulfonamd,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_sulfone,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_term_acetylene,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_tetrazole,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_thiazole,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_thiocyan,2D Descriptor,RDKit 2D Physicochemical Property,False,True
+fr_thiophene,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_unbrch_alkane,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+fr_urea,2D Descriptor,RDKit 2D Physicochemical Property,False,False
+ECFP4_0,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_2,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_3,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_4,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_5,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_6,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_7,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_8,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_9,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_10,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_11,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_12,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_13,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_14,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_15,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_16,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_17,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_18,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_19,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_20,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_21,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_22,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_23,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_24,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_25,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_26,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_27,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_28,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_29,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_30,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_31,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_32,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_33,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_34,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_35,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_36,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_37,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_38,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_39,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_40,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_41,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_42,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_43,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_44,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_45,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_46,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_47,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_48,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_49,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_50,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_51,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_52,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_53,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_54,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_55,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_56,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_57,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_58,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_59,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_60,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_61,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_62,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_63,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_64,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_65,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_66,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_67,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_68,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_69,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_70,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_71,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_72,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_73,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_74,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_75,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_76,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_77,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_78,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_79,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_80,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_81,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_82,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_83,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_84,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_85,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_86,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_87,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_88,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_89,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_90,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_91,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_92,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_93,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_94,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_95,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_96,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_97,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_98,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_99,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_100,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_101,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_102,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_103,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_104,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_105,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_106,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_107,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_108,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_109,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_110,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_111,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_112,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_113,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_114,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_115,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_116,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_117,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_118,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_119,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_120,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_121,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_122,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_123,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_124,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_125,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_126,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_127,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_128,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_129,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_130,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_131,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_132,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_133,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_134,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_135,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_136,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_137,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_138,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_139,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_140,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_141,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_142,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_143,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_144,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_145,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_146,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_147,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_148,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_149,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_150,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_151,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_152,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_153,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_154,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_155,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_156,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_157,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_158,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_159,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_160,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_161,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_162,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_163,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_164,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_165,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_166,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_167,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_168,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_169,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_170,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_171,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_172,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_173,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_174,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_175,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_176,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_177,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_178,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_179,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_180,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_181,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_182,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_183,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_184,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_185,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_186,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_187,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_188,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_189,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_190,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_191,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_192,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_193,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_194,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_195,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_196,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_197,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_198,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_199,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_200,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_201,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_202,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_203,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_204,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_205,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_206,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_207,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_208,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_209,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_210,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_211,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_212,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_213,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_214,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_215,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_216,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_217,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_218,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_219,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_220,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_221,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_222,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_223,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_224,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_225,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_226,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_227,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_228,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_229,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_230,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_231,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_232,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_233,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_234,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_235,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_236,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_237,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_238,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_239,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_240,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_241,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_242,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_243,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_244,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_245,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_246,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_247,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_248,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_249,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_250,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_251,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_252,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_253,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_254,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_255,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_256,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_257,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_258,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_259,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_260,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_261,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_262,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_263,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_264,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_265,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_266,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_267,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_268,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_269,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_270,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_271,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_272,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_273,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_274,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_275,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_276,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_277,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_278,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_279,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_280,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_281,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_282,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_283,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_284,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_285,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_286,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_287,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_288,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_289,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_290,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_291,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_292,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_293,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_294,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_295,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_296,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_297,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_298,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_299,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_300,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_301,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_302,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_303,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_304,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_305,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_306,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_307,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_308,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_309,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_310,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_311,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_312,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_313,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_314,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_315,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_316,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_317,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_318,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_319,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_320,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_321,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_322,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_323,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_324,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_325,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_326,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_327,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_328,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_329,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_330,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_331,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_332,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_333,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_334,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_335,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_336,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_337,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_338,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_339,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_340,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_341,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_342,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_343,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_344,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_345,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_346,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_347,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_348,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_349,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_350,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_351,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_352,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_353,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_354,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_355,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_356,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_357,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_358,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_359,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_360,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_361,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_362,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_363,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_364,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_365,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_366,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_367,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_368,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_369,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_370,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_371,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_372,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_373,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_374,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_375,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_376,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_377,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_378,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_379,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_380,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_381,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_382,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_383,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_384,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_385,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_386,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_387,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_388,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_389,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_390,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_391,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_392,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_393,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_394,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_395,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_396,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_397,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_398,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_399,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_400,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_401,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_402,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_403,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_404,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_405,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_406,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_407,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_408,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_409,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_410,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_411,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_412,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_413,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_414,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_415,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_416,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_417,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_418,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_419,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_420,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_421,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_422,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_423,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_424,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_425,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_426,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_427,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_428,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_429,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_430,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_431,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_432,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_433,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_434,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_435,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_436,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_437,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_438,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_439,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_440,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_441,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_442,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_443,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_444,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_445,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_446,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_447,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_448,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_449,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_450,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_451,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_452,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_453,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_454,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_455,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_456,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_457,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_458,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_459,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_460,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_461,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_462,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_463,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_464,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_465,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_466,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_467,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_468,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_469,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_470,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_471,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_472,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_473,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_474,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_475,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_476,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_477,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_478,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_479,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_480,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_481,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_482,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_483,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_484,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_485,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_486,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_487,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_488,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_489,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_490,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_491,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_492,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_493,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_494,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_495,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_496,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_497,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_498,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_499,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_500,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_501,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_502,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_503,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_504,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_505,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_506,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_507,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_508,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_509,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_510,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_511,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_512,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_513,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_514,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_515,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_516,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_517,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_518,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_519,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_520,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_521,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_522,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_523,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_524,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_525,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_526,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_527,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_528,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_529,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_530,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_531,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_532,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_533,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_534,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_535,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_536,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_537,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_538,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_539,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_540,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_541,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_542,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_543,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_544,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_545,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_546,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_547,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_548,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_549,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_550,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_551,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_552,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_553,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_554,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_555,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_556,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_557,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_558,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_559,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_560,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_561,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_562,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_563,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_564,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_565,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_566,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_567,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_568,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_569,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_570,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_571,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_572,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_573,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_574,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_575,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_576,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_577,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_578,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_579,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_580,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_581,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_582,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_583,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_584,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_585,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_586,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_587,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_588,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_589,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_590,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_591,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_592,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_593,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_594,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_595,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_596,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_597,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_598,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_599,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_600,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_601,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_602,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_603,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_604,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_605,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_606,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_607,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_608,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_609,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_610,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_611,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_612,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_613,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_614,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_615,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_616,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_617,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_618,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_619,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_620,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_621,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_622,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_623,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_624,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_625,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_626,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_627,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_628,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_629,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_630,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_631,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_632,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_633,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_634,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_635,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_636,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_637,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_638,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_639,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_640,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_641,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_642,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_643,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_644,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_645,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_646,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_647,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_648,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_649,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_650,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_651,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_652,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_653,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_654,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_655,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_656,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_657,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_658,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_659,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_660,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_661,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_662,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_663,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_664,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_665,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_666,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_667,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_668,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_669,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_670,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_671,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_672,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_673,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_674,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_675,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_676,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_677,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_678,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_679,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_680,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_681,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_682,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_683,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_684,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_685,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_686,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_687,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_688,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_689,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_690,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_691,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_692,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_693,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_694,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_695,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_696,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_697,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_698,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_699,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_700,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_701,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_702,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_703,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_704,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_705,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_706,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_707,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_708,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_709,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_710,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_711,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_712,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_713,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_714,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_715,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_716,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_717,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_718,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_719,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_720,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_721,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_722,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_723,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_724,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_725,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_726,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_727,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_728,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_729,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_730,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_731,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_732,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_733,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_734,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_735,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_736,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_737,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_738,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_739,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_740,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_741,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_742,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_743,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_744,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_745,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_746,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_747,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_748,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_749,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_750,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_751,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_752,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_753,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_754,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_755,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_756,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_757,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_758,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_759,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_760,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_761,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_762,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_763,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_764,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_765,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_766,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_767,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_768,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_769,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_770,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_771,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_772,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_773,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_774,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_775,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_776,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_777,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_778,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_779,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_780,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_781,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_782,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_783,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_784,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_785,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_786,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_787,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_788,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_789,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_790,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_791,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_792,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_793,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_794,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_795,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_796,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_797,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_798,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_799,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_800,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_801,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_802,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_803,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_804,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_805,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_806,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_807,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_808,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_809,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_810,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_811,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_812,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_813,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_814,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_815,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_816,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_817,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_818,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_819,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_820,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_821,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_822,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_823,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_824,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_825,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_826,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_827,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_828,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_829,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_830,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_831,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_832,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_833,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_834,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_835,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_836,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_837,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_838,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_839,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_840,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_841,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_842,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_843,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_844,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_845,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_846,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_847,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_848,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_849,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_850,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_851,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_852,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_853,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_854,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_855,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_856,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_857,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_858,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_859,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_860,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_861,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_862,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_863,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_864,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_865,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_866,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_867,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_868,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_869,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_870,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_871,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_872,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_873,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_874,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_875,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_876,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_877,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_878,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_879,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_880,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_881,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_882,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_883,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_884,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_885,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_886,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_887,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_888,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_889,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_890,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_891,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_892,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_893,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_894,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_895,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_896,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_897,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_898,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_899,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_900,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_901,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_902,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_903,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_904,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_905,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_906,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_907,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_908,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_909,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_910,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_911,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_912,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_913,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_914,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_915,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_916,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_917,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_918,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_919,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_920,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_921,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_922,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_923,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_924,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_925,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_926,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_927,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_928,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_929,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_930,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_931,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_932,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_933,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_934,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_935,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_936,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_937,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_938,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_939,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_940,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_941,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_942,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_943,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_944,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_945,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_946,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_947,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_948,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_949,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_950,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_951,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_952,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_953,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_954,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_955,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_956,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_957,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_958,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_959,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_960,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_961,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_962,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_963,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_964,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_965,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_966,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_967,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_968,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_969,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_970,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_971,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_972,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_973,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_974,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_975,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_976,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_977,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_978,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_979,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_980,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_981,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_982,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_983,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_984,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_985,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_986,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_987,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_988,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_989,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_990,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_991,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_992,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_993,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_994,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_995,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_996,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_997,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_998,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_999,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1000,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1001,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1002,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1003,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1004,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1005,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1006,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1007,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1008,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1009,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1010,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1011,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1012,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1013,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1014,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1015,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1016,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1017,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1018,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1019,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1020,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1021,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1022,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
+ECFP4_1023,Morgan Fingerprint,"ECFP4 Radius 2, 1024-bit binary vector",False,False
